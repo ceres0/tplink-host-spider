@@ -6,7 +6,7 @@
 ::1          localhost
 
 # Dynamic WAN IP entries (auto-updated)
-# Updated at: 2026-12-23T14:57:58.227628
-0.0.0.0    3090-duo.lab305.server
-0.0.0.0    2080ti-duo.lab305.server
-0.0.0.0    Nvidia-Jetson-Orin-NX-1.board.lab305.server
+# Updated at: 2026-12-23T15:03:19.887382
+10.96.235.125    3090-duo.lab305.server
+10.96.235.125    2080ti-duo.lab305.server
+10.96.235.125    Nvidia-Jetson-Orin-NX-1.board.lab305.server
